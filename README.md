@@ -8,4 +8,4 @@ Engineer.
 
 ---
 
-> ⚠️ **Warning: 纯正豆芽<img src="sprout.png" width="18" title="纯新人，需要指导和教导">警告。** 使用 CC0 协议是因为我真的是新手（豆芽 = 纯新人，求好心人教导）。
+> ⚠️ **Warning: 纯正豆芽<img src="sprout.png" width="18" title="纯新人，需要指导和教导">警告。** 使用 CC0 协议是因为我真的是新手。
