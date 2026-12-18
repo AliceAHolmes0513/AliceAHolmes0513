@@ -1,12 +1,7 @@
-- 👋 Hi, I’m @AliceAHolmes0513
-- 👀 I’m interested in C/C++/Python
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me Alice.A.Holmes@outlook.com
-is a pure freshman in this area and wish to make progress
+# 👋 Hi, I'm @AliceAHolmes0513
 
+Engineer.
 
-<!---
-AliceAHolmes0513/AliceAHolmes0513 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Interests:** C / C++ · Python · Critical Care Medicine (重症医学) · General Practice (全科医学) · Neuroscience & Cognitive Science (神经与认知科学) · LLM
+
+**Reach me:** Alice.A.Holmes@outlook.com
